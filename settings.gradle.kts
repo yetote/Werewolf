@@ -23,3 +23,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "Werewolf"
 include(":app")
+include(":ui:werewolf")
+include(":feature:werewolf")

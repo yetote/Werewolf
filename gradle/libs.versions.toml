@@ -73,6 +73,7 @@ cn-therouter = { id = "cn.therouter", version.ref = "theRoute" }
 cn-therouter-plugin = { id = "therouter" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 kapt = { id = "org.jetbrains.kotlin.kapt", version.ref = "kotlin" }
+android-library = { id = "com.android.library", version.ref = "agp" }
 
 
 
