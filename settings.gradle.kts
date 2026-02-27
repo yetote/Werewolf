@@ -25,3 +25,7 @@ rootProject.name = "Werewolf"
 include(":app")
 include(":ui:werewolf")
 include(":feature:werewolf")
+include(":core:network")
+include(":core:ai")
+include(":core:datastore")
+include(":core:repository")
